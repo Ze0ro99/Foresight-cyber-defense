@@ -1,5 +1,2 @@
-import ResearchWorkspace from '@/components/ResearchWorkspace';
-
-export default function HomePage() {
-  return <ResearchWorkspace />;
-}
+import CyberDefensePlaybooks from "@/components/CyberDefensePlaybooks";
+export default function Home(){return <CyberDefensePlaybooks/>;}

@@ -1,5 +1,3 @@
-import ResearchWorkspace from '@/components/ResearchWorkspace';
-
-export default function HomePage() {
-  return <ResearchWorkspace />;
-}
+import {PORTAL} from "@/lib/portal-contract.mjs";
+const features=["CISA KEV source-linked advisories","Defensive mitigation playbooks and patch tracking","Post-quantum migration inventory and crypto-agility planning","Permissioned contract hosting design (not activated)","Tenant isolation and evidence-based security status"];
+export default function Home(){return <main className="page"><div className="top">FORESIGHT PATHS · PORTAL / {PORTAL.id.toUpperCase()}</div><section className="card"><p>INDEPENDENT PRODUCT WORKSPACE</p><h1>Foresight Cyber Defense</h1><p>Defensive vulnerability intelligence, PQC readiness and reviewed hosting</p><div className="grid">{features.map(item=><div className="item" key={item}>{item}</div>)}</div><p style={{marginTop:28}}>This is an isolated portal foundation. Capability claims require source evidence, authorization, network separation and passing acceptance checks.</p></section></main>}

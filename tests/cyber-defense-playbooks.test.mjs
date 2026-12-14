@@ -42,10 +42,11 @@ test("draft rejects empty selection and limits the selection to five",()=>{
 test("UI uses live CISA API and remains non-executing",()=>{
  const component=readFileSync(new URL("../components/CyberDefensePlaybooks.tsx",import.meta.url),"utf8");
  const route=readFileSync(new URL("../app/api/kev/route.ts",import.meta.url),"utf8");
- assert.match(component,/fetch\\("\\/api\\/kev"/);
- assert.match(component,/buildCyberDefenseIndicatorDraft\\(items,selected,fetchedAt\\)/);
- assert.match(component,/no device isolation/);
- assert.match(route,/knownExploitedVulnerabilities|cveID/);
- assert.match(route,/nvd\\.nist\\.gov/);
- assert.doesNotMatch(component,/applyMitigation\\(|executePlaybook\\(/i);
+ assert.ok(component.includes('fetch("/api/kev"'));
+ assert.ok(component.includes("buildCyberDefenseIndicatorDraft(items,selected,fetchedAt)"));
+ assert.ok(component.includes("no device isolation"));
+ assert.ok(route.includes("cveID"));
+ assert.ok(route.includes("nvd.nist.gov"));
+ assert.ok(!component.includes("applyMitigation("));
+ assert.ok(!component.includes("executePlaybook("));
 });

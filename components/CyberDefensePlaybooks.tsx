@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { buildCyberDefenseIndicatorDraft, getCyberDefensePlaybooks } from "@/lib/cyber-defense-playbooks.mjs";
+import PqcMigrationPlanner from "@/components/PqcMigrationPlanner";
 
 type KevItem = {
   cveID:string; vendorProject:string; product:string; vulnerabilityName:string;
@@ -116,6 +117,7 @@ export default function CyberDefensePlaybooks() {
           </article>)}
         </div>
       </section>
+      <PqcMigrationPlanner />
     </section>
   </main>;
 }

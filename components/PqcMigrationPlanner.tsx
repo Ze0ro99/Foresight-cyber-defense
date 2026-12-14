@@ -26,6 +26,26 @@ type RecordInput = {
   referenceUrl: string;
   notes: string;
 };
+type InventoryRecord = {
+  id: string;
+  assetName: string;
+  owner: string;
+  product: string;
+  role: string;
+  algorithm: string;
+  algorithmClass: string;
+  retention: string;
+  exposure: string;
+  status: string;
+  priority: string;
+  migrationDate: string | null;
+  referenceUrl: string | null;
+  notes: string;
+  assessmentBasis: string;
+  cryptographicDiscoveryPerformed: boolean;
+  complianceVerified: boolean;
+  certificationClaimed: boolean;
+};
 
 const emptyRecord: RecordInput = {
   assetName: "",
@@ -160,7 +180,7 @@ const labels: Record<string, Record<string, string>> = {
 export default function PqcMigrationPlanner() {
   const [locale, setLocale] = useState<"en" | "ar">("en");
   const [form, setForm] = useState<RecordInput>(emptyRecord);
-  const [records, setRecords] = useState<Array<RecordInput & { id: string; algorithmClass: string }>>([]);
+  const [records, setRecords] = useState<InventoryRecord[]>([]);
   const [checks, setChecks] = useState<Record<string, boolean>>({});
   const [errors, setErrors] = useState<string[]>([]);
   const [message, setMessage] = useState("");

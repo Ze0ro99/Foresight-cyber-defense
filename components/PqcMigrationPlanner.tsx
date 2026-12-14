@@ -202,7 +202,7 @@ export default function PqcMigrationPlanner() {
     const result = normalizePqcInventoryItem(form);
     setErrors(result.errors);
     if (!result.ok) return;
-    setRecords(current => [...current, { ...result.item, id: crypto.randomUUID() }]);
+    setRecords(current => [...current, { ...result.item, migrationDate: result.item.migrationDate ?? null, referenceUrl: result.item.referenceUrl ?? null, id: crypto.randomUUID() }]);
     setForm(emptyRecord);
     setErrors([]);
     setMessage("");

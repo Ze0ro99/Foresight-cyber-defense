@@ -1,3 +1,45 @@
 :root{color-scheme:dark;--bg:#070b14;--line:#28364a;--text:#e7eef9;--muted:#9aabc0;--cyan:#35d6d0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,sans-serif}.page{max-width:1100px;margin:0 auto;padding:clamp(18px,4vw,48px)}.top{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.15em}.card{margin-top:30px;padding:clamp(20px,4vw,36px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#111e31,#0a1220)}h1{font-size:clamp(28px,4vw,46px);margin:14px 0}p{color:var(--muted);line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:26px}.item{padding:16px;border:1px solid var(--line);border-radius:12px;background:#ffffff06;font-size:13px}@media(max-width:600px){.page{padding:14px}}
 
 .cyber-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}.cyber-head select{background:#101b2b;color:#e7eef9;border:1px solid #28364a;padding:8px;border-radius:8px}.cyber-warning{margin:20px 0;padding:14px;border:1px solid rgba(245,185,66,.35);background:rgba(245,185,66,.07);border-radius:12px;color:#f4d28c;font-size:12px;line-height:1.6}.cyber-section{margin-top:22px;padding:18px;border:1px solid #28364a;border-radius:14px;background:#ffffff05}.cyber-section h2{font-size:16px;margin:0 0 12px}.cyber-section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.cyber-badge{font-size:10px;color:#8fe5db;border:1px solid rgba(53,214,208,.35);padding:5px 9px;border-radius:999px}.cyber-muted{color:#9aabc0;font-size:12px;margin:10px 0}.kev-row,.cyber-task{display:flex;align-items:flex-start;gap:10px;padding:12px 4px;border-bottom:1px solid #ffffff12;font-size:12px}.kev-row input,.cyber-task input{margin-top:3px;accent-color:#35d6d0}.kev-main,.cyber-task span{display:grid;gap:5px;flex:1}.kev-main small,.cyber-task small,.cyber-evidence small,.cyber-stage small{color:#9aabc0;font-size:10px;line-height:1.5}.kev-row a{color:#7ddbd5;font-size:10px}.cyber-button{background:#0e6c69;color:white;border:1px solid #35d6d0;border-radius:8px;padding:9px 14px;font-size:11px;margin-top:12px}.cyber-button:disabled{opacity:.45;cursor:not-allowed}.cyber-button.secondary{margin:0;background:#17283a;border-color:#486079}.cyber-evidence{border:1px solid #28364a;border-radius:9px;padding:12px;margin:10px 0;font-size:12px}.cyber-evidence p{margin:5px 0;color:#b1c1d4}.cyber-playbooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.cyber-stage{background:#111e31;border:1px solid #28364a;border-radius:10px;padding:13px;font-size:11px}.cyber-stage h3{font-size:13px;margin:0 0 7px}.cyber-stage p{font-size:11px;line-height:1.6;color:#b1c1d4}.cyber-stage ul{padding-inline-start:18px;color:#b1c1d4;line-height:1.6}.cyber-stage li{margin:6px 0}
+
+
+/* Owner-supplied post-quantum cryptography inventory planner */
+.pqc-section{margin-top:24px;padding:18px;border:1px solid #35465d;border-radius:14px;background:linear-gradient(145deg,#101c2d,#0b1523)}
+.pqc-title-row select{background:#101b2b;color:#e7eef9;border:1px solid #28364a;padding:8px;border-radius:8px}
+.pqc-disclosure{margin:16px 0;padding:13px;border:1px solid rgba(53,214,208,.28);border-radius:11px;background:#35d6d00a;color:#c1e9e6;font-size:11px;line-height:1.65}
+.pqc-disclosure p{margin:5px 0 0;color:#9aabc0;font-size:10px}
+.pqc-form-wrap{padding:14px;border:1px solid #28364a;border-radius:12px;background:#ffffff03}
+.pqc-form{display:grid;gap:12px}
+.pqc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pqc-form label{display:grid;gap:7px;color:#a8bacf;font-size:10px}
+.pqc-form input:not([type=checkbox]),.pqc-form select,.pqc-form textarea{width:100%;min-width:0;padding:10px 11px;border:1px solid #40516a;border-radius:8px;background:#070d18;color:#e7eef9;font:inherit;font-size:11px}
+.pqc-form textarea{resize:vertical;line-height:1.55}
+.pqc-full-field{display:grid;gap:7px}
+.pqc-errors{margin:0;padding:11px 11px 11px 27px;border:1px solid #a84f4f;border-radius:8px;background:#a84f4f12;color:#ffb7b7;font-size:10px;line-height:1.7}
+.pqc-inventory-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 12px}
+.pqc-inventory-head h3,.pqc-standards h3{margin:0;font-size:14px}
+.pqc-inventory-head span{color:#9aabc0;font-size:10px}
+.pqc-records{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:10px}
+.pqc-record{display:grid;gap:9px;padding:13px;border:1px solid #28364a;border-radius:10px;background:#ffffff04;font-size:11px;min-width:0}
+.pqc-record-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.pqc-record-head strong{font-size:12px;overflow-wrap:anywhere}
+.pqc-record-head button{background:transparent;border:1px solid #40516a;border-radius:6px;color:#aabbd0;padding:5px 8px;font-size:9px}
+.pqc-record-tags{display:flex;gap:6px;flex-wrap:wrap}
+.pqc-record-tags span{padding:4px 6px;border:1px solid #3a4e66;border-radius:6px;color:#b4c4d7;font-size:9px;overflow-wrap:anywhere}
+.pqc-record p{margin:0;color:#a9bacb;font-size:10px}
+.pqc-record small{color:#91a5b9;font-size:9px;overflow-wrap:anywhere}
+.pqc-record a,.pqc-standards a{color:#7ddbd5;font-size:10px;overflow-wrap:anywhere}
+.pqc-checklist{margin-top:18px;padding:14px;border:1px solid #28364a;border-radius:11px;background:#ffffff03}
+.pqc-progress{height:6px;margin:10px 0 13px;overflow:hidden;border-radius:99px;background:#26374b}
+.pqc-progress span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#35d6d0,#a58cff);transition:width .2s ease}
+.pqc-check{display:flex!important;align-items:flex-start;gap:10px;padding:11px 2px;border-bottom:1px solid #ffffff12;color:#e7eef9!important}
+.pqc-check:last-child{border-bottom:0}
+.pqc-check input{margin-top:3px;accent-color:#35d6d0}
+.pqc-check span{display:grid;gap:5px}
+.pqc-check strong{font-size:10px}
+.pqc-check small{color:#9aabc0;font-size:9px;line-height:1.5}
+.pqc-standards{margin-top:18px;padding:14px;border:1px solid #28364a;border-radius:11px;background:#ffffff03}
+.pqc-standards p{font-size:10px;line-height:1.65}
+.pqc-standards ul{display:flex;gap:10px;flex-wrap:wrap;padding-inline-start:18px}
+.pqc-standards li{margin:4px 14px 4px 0}
+@media(max-width:620px){.pqc-records{grid-template-columns:1fr}.pqc-inventory-head{align-items:flex-start}.pqc-title-row{align-items:flex-start}}
